@@ -1,1 +1,1 @@
-![Ivan Franko University](http://www.euroosvita.net/prog/data/upimages/2_korpus.JPG)
+![Ivan Franko University](https://www.lmn.in.ua/wp-content/uploads/2019/06/04142152_ak_large-1043x380.jpg)
