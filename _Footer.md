@@ -1,1 +1,1 @@
-![Ivan Franko University](https://github.com/orestotel/ProjectCPlusPlus)
+![Ivan Franko University](http://www.euroosvita.net/prog/data/upimages/2_korpus.JPG)
